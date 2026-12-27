@@ -1,8 +1,9 @@
 # Tiến độ
 
 ## Đang làm
-- Character: hồ sơ chính thức Thẩm Độ, Thẩm Chỉ, Quách Hoài Nhân, A Mộc.
-- Sau đó Plot: dàn ý chương 1–5, trình tác giả duyệt.
+- Đã có 4 hồ sơ nhân vật chính thức (chi tiết #31–#43 là đề xuất).
+- Plot: dàn ý chương 1–5, trình tác giả duyệt.
+- Chờ tác giả: Quách có dính tới cái chết mất mặt của mẹ Thẩm Chỉ không (#38); A Mộc có chứng kiến đêm Thẩm Độ chết không (#43).
 - Chờ tác giả: văn mẫu để bắt giọng; duyệt `the-gioi/ue-dao.md` (dùng được làm không khí, chưa phải luật).
 
 ## Tình tiết đang treo
