@@ -1,6 +1,6 @@
 # Uế đạo trong đời thường
 
-> Đề xuất của Worldbuilder, chưa chốt. Thiết lập gốc của tác giả ở `than-va-ue-dao.md`.
+> Tác giả đã duyệt (27/12/2026), rồi sửa cho khớp: làng Lộ Khê toàn người thường. Dân thấy dấu vết nhưng không biết gọi đó là uế đạo. Thiết lập gốc của tác giả ở `than-va-ue-dao.md`.
 
 ## Uế đạo hiện ra thế nào #Claude's idea[11]
 
@@ -22,7 +22,7 @@ Người thường không thấy uế đạo như một thứ có hình. Họ ch
 - Thắp một nén nhang trước người bị nghi. Khói nghiêng hẳn về phía họ là bị uế.
 - Vật bị uế thì đem thả xuống suối, không đốt, vì tin đốt thì khói bay vào nhà người khác.
 - Người bị nhẹ thì cạo lớp da có dấu hiệu, kiêng ra ngoài lúc gần sáng một tháng.
-- Người bị nặng thì phải khai lên Lộ Đường. Rất ít nhà chịu khai, vì người được đưa lên đồi không thấy ai về.
+- Người bị nặng thì nhà giấu đi, hoặc đưa ra khỏi làng. Không có ai đủ sức chữa.
 
 ## Dấu vết của ba tà thần
 
@@ -38,7 +38,7 @@ Người thường không biết tên ba vị này. Họ chỉ gặp dấu vết
 - Người quen về nhà, mặt đúng là mặt họ nhưng hai con mắt cách nhau xa hơn một chút.
 - Tượng và tranh thờ một sáng bị mất mặt.
 - Người ngủ dậy soi nước không nhận ra mình, phải sờ lên mặt mới chắc.
-- Dân hay nhầm dấu vết của Ông Mượn với người tu Trổ Mặt, và ngược lại. Lộ Đường không giải thích cho dân sự khác nhau.
+- Ở những nơi có người tu, dấu vết của Ông Mượn hay bị nhầm với người Trổ Mặt.
 
 **Nghiệt Liên, dân gọi là "Sen Trổ"** #Claude's idea[14]
 - Sen mọc ở chỗ không có ao: trong chum nước, trong vũng nước mưa, nơi từng có người chết oan.

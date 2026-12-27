@@ -5,6 +5,7 @@
 - Tên truyện: chưa chốt
 - Thể loại: 💡 fantasy tu tiên, khuynh hướng quỷ dị, hơi huyền ảo
 - Ngôi kể: tạm dùng ngôi thứ ba, bám theo nhân vật chính, gọi là "cậu" (theo đoạn tác giả viết; chưa chốt)
+- Mở đầu truyện: 💡 làng bình thường, mọi nhân vật là người thường, chưa ai có cảnh giới. Tu luyện chỉ là lời đồn.
 - Tên người, tên đất: 💡 kiểu Trung Quốc, viết Hán Việt
 - Bối cảnh: 💡 Lục Ngạn Giới, thế giới có thật, bị uế đạo quỷ dị làm ô nhiễm. Xem `the-gioi/than-va-ue-dao.md`, `the-gioi/canh-gioi.md`
 - Nhân vật chính: 💡 Thẩm Độ (沈渡), cũng là tên người chết đuối. Gặp biến cố, vào bệnh viện khi chưa chết não; chỉ chết não khi ý thức bị vị thần Trung (中) chuyển sang Lục Ngạn Giới, vào thân xác một người chết đuối có kẻ thù và câu chuyện riêng. Là người thường được Trung chọn để trở thành một Trung khác.

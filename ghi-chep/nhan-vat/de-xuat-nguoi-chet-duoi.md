@@ -2,7 +2,7 @@
 
 > Tất cả là đề xuất, chưa phải hồ sơ chính thức.
 >
-> **Tác giả duyệt phương án C (27/12/2026).** Tên mới: Đỗ Bính → Thẩm Độ (沈渡), Thì → Thẩm Chỉ (沈芷), Quách → Quách Hoài Nhân (郭怀仁), thằng câm → A Mộc (阿木). A và B bị loại.
+> **Tác giả duyệt phương án C (27/12/2026).** Tên mới: Đỗ Bính → Thẩm Độ (沈渡), Thì → Thẩm Chỉ (沈芷), Quách → Quách Hoài Nhân (郭怀仁), thằng câm → A Mộc (阿木). A và B bị loại. Sau đó tác giả sửa: Quách là người thường, bỏ phần Trổ Mặt và nửa khuôn mặt, xem `quach-hoai-nhan.md`.
 >
 > Tên làng, tên suối để trống chờ Worldbuilder.
 

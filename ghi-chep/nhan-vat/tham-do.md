@@ -31,6 +31,6 @@ Gọi chị, xưng em; gọi Quách là thầy, xưng con; gọi A Mộc bằng 
 - Đã biết những gì:
   - BIẾT: toàn bộ ký ức của Thẩm Độ cũ, kể cả chuyện bắt nạt và bát thuốc ấm.
   - TIN NHẦM: bị chuột rút; Quách cúi xuống cứu.
-  - KHÔNG BIẾT: đời ở Trái Đất, mình được Trung chọn; thuốc bị hạ; Quách hứng hơi thở; nửa khuôn mặt trên lưng lão.
+  - KHÔNG BIẾT: đời ở Trái Đất, mình được Trung chọn; thuốc bị hạ; Quách hứng hơi thở.
 
 ## Xuất hiện
