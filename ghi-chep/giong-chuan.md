@@ -1,3 +1,19 @@
+# Giọng chuẩn của truyện
+
+> 💡 Tác giả duyệt 27/12/2026. Mọi agent viết, sửa hoặc chấm chương phải đọc file này trước. Đây cũng là đoạn mở đầu chương 1.
+
+## Cách kể
+
+- Người kể bám sát đầu óc Thẩm Độ: cục cằn, hay chửi, tính toán tiền nong, hơi buồn cười.
+- Chuyện lạ kể tỉnh bơ rồi đi tiếp. Không giải thích, không dừng lại để rợn. Mỗi cảnh vài thứ lạ là đủ.
+- Gọi thẳng cảm xúc khi cần ("Cậu sợ"). Gần như không so sánh.
+- Ký ức lộ ra qua bực dọc và việc cụ thể, không kê lý lịch.
+- Cái tốt của main chỉ ló ra bằng một việc nhỏ mà chính cậu không hiểu.
+- Thoại cụt, đời thường, có người lảng. Kết cảnh bằng một việc.
+- Học cách kể, không lặp lại chi tiết (cá, vịt, mặt nước đục) hay câu chữ của đoạn mẫu.
+
+## Đoạn mẫu
+
 Cậu trôi lâu lắm. Ban đầu còn đếm, sau quên mất đang đếm tới đâu, rồi quên luôn là mình có đếm. Phía trước có ánh sáng. Cậu cứ trôi về phía đó vì chẳng có phía nào khác.
 
 Mở mắt ra thì cậu đang nằm ngửa giữa một con suối, nước lùa vào cổ áo, quần áo ướt sạch.

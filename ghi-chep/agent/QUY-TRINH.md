@@ -41,7 +41,7 @@ Skill ở `.claude/skills/khu-van-ai/SKILL.md`. Quét chương: `python3 .claude
 ## Mỗi lần nhận việc
 
 1. Lấy bản mới nhất: `git fetch origin claude/clever-galileo-qxir0z && git merge --no-edit FETCH_HEAD`.
-2. Chỉ đọc file cần cho việc được giao (tiết kiệm hạn mức).
+2. Writer, Dialogue, Editor, Critic luôn đọc `ghi-chep/giong-chuan.md` trước. Chỉ đọc file cần cho việc được giao (tiết kiệm hạn mức).
 3. Làm đúng phạm vi. Thiếu điều chỉ tác giả quyết được thì hỏi, không bịa.
 4. Cập nhật 3 file trong `ghi-chep/agent/<vai-tro>/`: `tien-do.md`, `nhat-ky.md`, `bai-hoc.md` (tạo khi cần, mỗi lần vài dòng). Ý của tác giả đánh dấu 💡, ý của Claude gắn `#Claude's idea[n]`.
 5. Commit tiếng Việt, push lên nhánh của mình. Không push nhánh khác, không tạo PR.

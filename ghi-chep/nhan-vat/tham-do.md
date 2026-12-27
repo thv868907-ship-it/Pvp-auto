@@ -20,6 +20,11 @@ Gọi chị, xưng em; gọi A Mộc bằng tên, xưng tôi (bản cũ: "thằn
 - "Chị ăn trước đi, em chưa đói."
 - "A Mộc, tôi không đánh. Cậu bỏ tay xuống đi."
 
+## Chi tiết đã có trong đoạn mở đầu
+- Lão Lương thuê cậu gác ruộng. Cậu nợ lão 32 đồng, lão thiếu công tháng này 18 đồng, còn 14. Độ cũ chưa bao giờ chịu nhận nợ.
+- Từng đánh A Mộc vì bị nhét đỉa vào nón.
+- Mặt cậu in xuống nước thì đục. Ói ra một con cá sống.
+
 ## Quan hệ
 - Thẩm Chỉ: chị ruột. Kẻ thù: chờ tác giả kể. A Mộc: người từng bị Độ bắt nạt.
 
