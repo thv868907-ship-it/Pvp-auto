@@ -4,6 +4,7 @@
 
 - Tên truyện: chưa chốt
 - Thể loại: 💡 fantasy tu tiên, khuynh hướng quỷ dị, hơi huyền ảo
+- Văn phong: 💡 kinh dị, kiểu Đạo Quỷ Dị Tiên (học không khí, không chép thiết lập hay câu chữ)
 - Ngôi kể: tạm dùng ngôi thứ ba, bám theo nhân vật chính, gọi là "cậu" (theo đoạn tác giả viết; chưa chốt)
 - Mở đầu truyện: 💡 làng bình thường, mọi nhân vật là người thường, chưa ai có cảnh giới. Tu luyện chỉ là lời đồn.
 - Cảnh giới: 💡 trong truyện dùng tên Hán Việt (Ẩm Lộ, Sinh Căn, Khai Diện...), không dùng tên thuần Việt. Bảng tra: `the-gioi/canh-gioi.md`
