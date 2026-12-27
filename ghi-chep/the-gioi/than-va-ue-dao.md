@@ -22,8 +22,16 @@
 - Lúc xảy ra biến cố và vào bệnh viện, main CHƯA chết não. Main chỉ chết não khi ý thức bị chuyển đi.
 - Tu luyện: hấp thụ sinh cơ từ thiên địa. Bảng cảnh giới là của thời sau khi thế giới bị ô nhiễm.
 
+- Sáu bờ là thân thể của ba chính thần và ba tà thần. Bờ trống là chỗ của Trung.
+- Main có toàn bộ ký ức của người chết đuối, nhưng KHÔNG có ký ức ở Trái Đất. Không biết mình được chọn.
+- Trung chọn main vì main từng đỡ đòn thay người khác, giống việc Trung đã làm. Đó cũng là biến cố đưa main vào viện (tác giả duyệt #Claude's idea[5]).
+
+## Đề xuất chưa duyệt
+
+- #Claude's idea[4]: ba trong năm bờ có chủ là thân thể tà thần, nên người Mút Sương phần lớn hút mồ hôi tà thần mà không biết; tu càng cao càng méo vì vậy.
+- #Claude's idea[3]: việc Trung làm main chết não được giấu thật lâu, là cú lật lớn.
+
 ## Chưa rõ, chờ tác giả
 
-1. Sáu bờ có phải là ba chính thần và ba tà thần, bờ trống là chỗ của Trung không? (`canh-gioi.md` ghi năm bờ có chủ, một bờ trống, nhưng chưa nói tên)
-2. Người chết đuối là ai, tự ngã hay bị kẻ thù dìm chết?
-3. Trước ô nhiễm người ta tu thế nào?
+1. Người chết đuối là ai, tự ngã hay bị kẻ thù dìm chết?
+2. Trước ô nhiễm người ta tu thế nào?

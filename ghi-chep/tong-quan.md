@@ -17,8 +17,13 @@
 > Cậu mở mắt ra thấy cậu đang nằm giữa một con suối
 > Nước thấm ước quần áo..
 
+## Điều main biết và không biết lúc mở đầu (💡)
+
+- Có: toàn bộ ký ức của người chết đuối.
+- Không có: ký ức ở Trái Đất. Không biết mình được Trung chọn.
+- Biến cố ở Trái Đất (người đọc có thể biết, main thì không): đỡ đòn thay người khác rồi vào viện.
+
 ## Câu hỏi chờ tác giả
 
-1. Biến cố khiến cậu vào viện là gì?
-2. Cậu có nhớ đời trước không? Muốn quay về hay ở lại?
-3. Các câu ở cuối `the-gioi/than-va-ue-dao.md`.
+1. Người chết đuối là ai, chết thế nào (Character đang đề xuất).
+2. Main muốn gì, khi đã quên đời ở Trái Đất?
