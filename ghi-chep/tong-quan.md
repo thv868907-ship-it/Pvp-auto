@@ -5,8 +5,8 @@
 - Tên truyện: chưa chốt
 - Thể loại: 💡 fantasy tu tiên, khuynh hướng quỷ dị, hơi huyền ảo
 - Ngôi kể: tạm dùng ngôi thứ ba, bám theo nhân vật chính, gọi là "cậu" (theo đoạn tác giả viết; chưa chốt)
-- Bối cảnh: chưa chốt
-- Nhân vật chính: 💡 chưa đặt tên. Ở thế giới thật đang chết não do một biến cố, nằm trên giường bệnh.
+- Bối cảnh: 💡 Lục Ngạn Giới, thế giới có thật, bị uế đạo quỷ dị làm ô nhiễm. Xem `the-gioi/than-va-ue-dao.md`, `the-gioi/canh-gioi.md`
+- Nhân vật chính: 💡 chưa đặt tên. Gặp biến cố, vào bệnh viện khi chưa chết não; chỉ chết não khi ý thức bị vị thần Trung (中) chuyển sang Lục Ngạn Giới, vào một thân xác ngẫu nhiên đã chết.
 - Nhân vật chính muốn gì: chưa chốt
 - Độ dài mỗi chương: 2.500–4.000 chữ (mặc định)
 
@@ -19,6 +19,6 @@
 
 ## Câu hỏi chờ tác giả
 
-1. Thế giới bên kia là thật, là ảo giác của bộ não đang chết, hay để lấp lửng?
-2. Biến cố khiến cậu chết não là gì?
-3. Cậu có nhớ đời trước không? Muốn quay về hay ở lại?
+1. Biến cố khiến cậu vào viện là gì?
+2. Cậu có nhớ đời trước không? Muốn quay về hay ở lại?
+3. Các câu ở cuối `the-gioi/than-va-ue-dao.md`.
