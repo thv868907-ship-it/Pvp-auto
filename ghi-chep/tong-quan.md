@@ -24,10 +24,11 @@
 
 - Có: toàn bộ ký ức của người chết đuối.
 - Không có: ký ức ở Trái Đất. Không biết mình được Trung chọn.
-- Biến cố ở Trái Đất (người đọc có thể biết, main thì không): đỡ đòn thay người khác rồi vào viện.
+- Biến cố ở Trái Đất (chưa lộ cho người đọc): đỡ đòn thay người khác rồi vào viện.
 
-- Tin nhầm: tưởng mình bị chuột rút và Quách Hoài Nhân cúi xuống cứu. Thật ra lão hạ thuốc và hứng hơi thở cuối.
+- Người đọc: 💡 giấu chuyện Trái Đất, mở thẳng ở con suối, lộ dần.
 
 ## Câu hỏi chờ tác giả
 
+0. Kẻ thù của Thẩm Độ cũ là ai, vì sao giết?
 1. Main muốn gì, khi đã quên đời ở Trái Đất?

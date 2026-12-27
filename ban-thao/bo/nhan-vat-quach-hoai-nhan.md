@@ -1,5 +1,7 @@
 # Quách Hoài Nhân (郭怀仁)
 
+> ĐÃ BỎ theo ý tác giả (27/12/2026), không dùng.
+>
 > Bản sửa của Director theo ý tác giả: người thường, không có cảnh giới, không có mặt mọc trên người. Động cơ mới CHỜ DUYỆT. #Claude's idea[44]
 
 - Tuổi, vai trò: ngoài sáu mươi, thầy lang được kính, người thường; kẻ giết Thẩm Độ cũ.

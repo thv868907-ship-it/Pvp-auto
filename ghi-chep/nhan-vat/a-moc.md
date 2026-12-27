@@ -16,12 +16,12 @@ Ba cử chỉ:
 - Vuốt tay ngang mặt từ trán xuống cằm: người không có mặt, điềm dữ.
 
 ## Quan hệ
-- Thẩm Độ: sợ và ghét, nay ngờ vực. Thẩm Chỉ: người duy nhất cho cơm. Quách: tránh, vì mèo và vịt đều tránh lão. #Claude's idea[42]
+- Thẩm Độ: sợ và ghét, nay ngờ vực. Thẩm Chỉ: người duy nhất cho cơm.
 
 ## Trạng thái hiện tại
 - Vị trí: bãi suối và làng Lộ Khê.
 - Vết thương: không.
 - Đồ mang theo: sào tre, dây nút.
-- Đã biết những gì: Độ vẫn hay bắt nạt mình. Có thấy gì đêm Độ chết hay không: chờ tác giả/Plot quyết. #Claude's idea[43]
+- Đã biết những gì: Độ vẫn hay bắt nạt mình. 💡 Đêm Độ chết có thấy một phần, hiểu sai, không kể ra được.
 
 ## Xuất hiện
