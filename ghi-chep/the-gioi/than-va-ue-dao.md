@@ -26,6 +26,10 @@
 - Main có toàn bộ ký ức của người chết đuối, nhưng KHÔNG có ký ức ở Trái Đất. Không biết mình được chọn.
 - Trung chọn main vì main từng đỡ đòn thay người khác, giống việc Trung đã làm. Đó cũng là biến cố đưa main vào viện (tác giả duyệt #Claude's idea[5]).
 
+- Thuở đầu chỉ có ba bờ của ba chính thần. Uế đạo tới, ba tà thần nằm xuống ép thêm ba bờ. Tên "Lục Ngạn" có sau, chính nó là dấu vết ô nhiễm. (duyệt #Claude's idea[16])
+- Người khác muốn thành bờ phải nằm xuống. Main mang thần thức của Trung nên có thể đứng ở bờ mà không nằm. (duyệt #Claude's idea[19])
+- Uế đạo tới từ thứ ở sau bầu trời. Người trong truyện không biết điều này.
+
 ## Đề xuất chưa duyệt
 
 - #Claude's idea[4]: ba trong năm bờ có chủ là thân thể tà thần, nên người Mút Sương phần lớn hút mồ hôi tà thần mà không biết; tu càng cao càng méo vì vậy.
@@ -33,5 +37,4 @@
 
 ## Chưa rõ, chờ tác giả
 
-1. Người chết đuối là ai, tự ngã hay bị kẻ thù dìm chết?
-2. Trước ô nhiễm người ta tu thế nào?
+1. Trước ô nhiễm người ta tu thế nào?

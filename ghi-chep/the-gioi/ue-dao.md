@@ -48,7 +48,7 @@ Người thường không biết tên ba vị này. Họ chỉ gặp dấu vết
 ## Người đời biết gì về ba chính thần #Claude's idea[15]
 
 **Điều dân tin:**
-- Có "hai Ông giữ trời". Tả Diệu giữ ngày, Hữu Minh giữ đêm và người chết. Lời khấn ở Khe Rịn chỉ gọi hai vị này.
+- Có "hai Ông giữ trời". Tả Diệu giữ ngày, Hữu Minh giữ đêm và người chết. Lời khấn ở Lộ Khê chỉ gọi hai vị này.
 - Bàn thờ ba chỗ vẫn còn theo lệ cũ, nhưng không ai nhớ chỗ giữa của ai. Có nhà nói để cho ông bà nhà mình, có nhà nói để cho người sắp chết.
 - Năm bờ đều là thần lành nằm xuống nuôi thế gian, nên hút sương là hưởng phúc của thần. (Nếu tác giả duyệt #Claude's idea[4], đây chính là chỗ hiểu sai lớn nhất.)
 

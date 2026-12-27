@@ -1,6 +1,8 @@
 # Soi lỗi thiết lập (than-va-ue-dao.md, canh-gioi.md)
 
 > Worldbuilder chỉ nêu, không sửa file của tác giả. Cách gỡ là đề xuất.
+>
+> Tác giả đã duyệt (27/12/2026): #16 (thuở đầu chỉ có ba bờ), #19 (main đứng ở bờ mà không nằm). Lỗi 5: uế đạo từ thứ ở sau bầu trời. #17, #18, #21 chưa duyệt.
 
 1. **Ai giữ ba bờ trước khi có tà thần?** (nặng nhất) Sáu bờ là thân của ba chính thần và ba tà thần, mà tà thần sinh ra sau khi bị ô nhiễm. Vậy từ khai thiên tới lúc ô nhiễm, ba bờ kia trống, hoặc thế giới chưa có đủ sáu bờ, thì cái tên "Lục Ngạn" có từ bao giờ?
    - Gỡ #Claude's idea[16]: thuở đầu chỉ có ba bờ (ba chính thần). Uế đạo tới, ba tà thần nằm xuống ép thêm ba bờ mới vào thế giới. Cái tên Lục Ngạn có sau, và chính nó là dấu vết của ô nhiễm.
