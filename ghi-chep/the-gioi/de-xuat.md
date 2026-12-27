@@ -1,5 +1,7 @@
 # Đề xuất thế giới (chờ tác giả chọn)
 
+> **Đã thay thế.** Tác giả không chọn hướng nào, đã tự đưa thiết lập Lục Ngạn Giới (`than-va-ue-dao.md`, `canh-gioi.md`). File này chỉ để tham khảo.
+
 > Cả ba hướng đều là ý của Worldbuilder, chưa chốt gì. Đoạn mở đầu của tác giả (trôi rất lâu, thấy ánh sáng, tỉnh dậy giữa con suối, nước thấm ướt quần áo) giữ nguyên ở cả ba.
 > Có thể lấy một hướng, hoặc ghép chi tiết từ hướng này sang hướng kia.
 
