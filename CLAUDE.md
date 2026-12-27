@@ -194,3 +194,9 @@ Nếu ghi chép và nội dung chương mâu thuẫn nhau → **nội dung chư�
 - Không tự ý đổi cốt truyện, giết nhân vật, lộ bí mật lớn khi tác giả chưa duyệt.
 - Không tóm tắt lại chương trong chính chương truyện.
 - Không bịa chi tiết địa phương hay văn hóa thật khi chưa có cơ sở. Nếu chưa biết thì hỏi hoặc giữ mô tả trung tính.
+
+---
+
+## 9. Làm việc nhiều agent
+
+Dự án chạy nhiều phiên, mỗi phiên một vai trò. Đọc `ghi-chep/agent/QUY-TRINH.md` trước khi làm. Khi phiên có vai trò được giao, chỉ sửa file thuộc vai trò đó; phần cập nhật ghi chép ở mục 5 được chia cho các agent theo bảng trong file ấy.
