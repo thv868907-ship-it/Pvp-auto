@@ -147,6 +147,8 @@
 
 ## Móc nối cốt truyện (gợi ý, chưa chốt)
 
+> Director ghi chú: tác giả đã chốt ba tà thần **sinh ra từ uế đạo**, nên bỏ phần "ba kẻ đã nhìn qua lỗ thủng" ở mục Nguồn ô nhiễm bên dưới.
+
 - **Vòng tu luyện khép kín:** sương mà người mới Mút chính là mồ hôi của kẻ đã Nằm Xuống. Thứ hút ngược ở Mọc Rễ là thân thể của thần.
 - **Tranh chỗ thứ sáu:** các tu sĩ Vá Trời không dám đột phá trước mặt nhau, ai cũng canh bờ còn trống.
 - **Nguồn ô nhiễm:** có thể là thứ ở sau bầu trời. Ba tà thần là ba kẻ đã nhìn qua lỗ thủng rồi mở cửa cho nó vào. Tả Thần và Hữu Thần đứng hai bên giữ vết rách không toạc thêm.
