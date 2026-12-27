@@ -1,9 +1,9 @@
 # Tiến độ
 
 ## Đang làm
-- Worldbuilder: vùng đất mở đầu và uế đạo trong đời thường.
-- Character: đề xuất 3 phương án người chết đuối và kẻ thù.
-- `the-gioi/de-xuat.md` chỉ để tham khảo, không phải thiết lập chính thức.
+- Chờ tác giả duyệt: người chết đuối (`nhan-vat/de-xuat-nguoi-chet-duoi.md`, Director khuyên C), vùng mở đầu (`the-gioi/vung-mo-dau.md`), uế đạo (`the-gioi/ue-dao.md`), cách gỡ lỗi (`the-gioi/soi-loi.md`).
+- Chờ tác giả gửi văn mẫu để bắt giọng.
+- Duyệt xong: Character lập hồ sơ chính thức, Plot lên dàn ý chương 1–5.
 
 ## Tình tiết đang treo
 - Main không nhớ Trái Đất, không biết mình được Trung chọn.
