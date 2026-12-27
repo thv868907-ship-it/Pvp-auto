@@ -1,5 +1,7 @@
 # Cảnh giới tu luyện Lục Ngạn Giới
 
+> 💡 Tác giả chốt (27/12/2026): khi viết truyện, gọi cảnh giới bằng tên **Hán Việt**, kể cả dân thường. Tên thuần Việt chỉ để tra cứu. Quy tắc này thay dòng "Cách gọi" ở cuối file.
+
 ## Nguyên lý chung
 
 - Tu luyện bắt đầu bằng việc hấp thụ sinh cơ trời đất. Sinh cơ đó vốn là sự sống của thứ khác.

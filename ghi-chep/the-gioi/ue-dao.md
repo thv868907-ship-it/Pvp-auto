@@ -38,7 +38,7 @@ Người thường không biết tên ba vị này. Họ chỉ gặp dấu vết
 - Người quen về nhà, mặt đúng là mặt họ nhưng hai con mắt cách nhau xa hơn một chút.
 - Tượng và tranh thờ một sáng bị mất mặt.
 - Người ngủ dậy soi nước không nhận ra mình, phải sờ lên mặt mới chắc.
-- Ở những nơi có người tu, dấu vết của Ông Mượn hay bị nhầm với người Trổ Mặt.
+- Ở những nơi có người tu, dấu vết của Ông Mượn hay bị nhầm với người Khai Diện.
 
 **Nghiệt Liên, dân gọi là "Sen Trổ"** #Claude's idea[14]
 - Sen mọc ở chỗ không có ao: trong chum nước, trong vũng nước mưa, nơi từng có người chết oan.
