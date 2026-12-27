@@ -28,6 +28,16 @@ Ngoài ra mỗi agent được sửa `ghi-chep/agent/<vai-tro>/` của mình. C�
 
 Mỗi lúc chỉ một agent được sửa `truyen/`.
 
+## Khâu kiểm duyệt: skill khu-van-ai (💡 tác giả yêu cầu)
+
+Skill ở `.claude/skills/khu-van-ai/SKILL.md`. Quét chương: `python3 .claude/skills/khu-van-ai/quet.py truyen/chuong-XXX.md`.
+
+- **Editor:** đọc skill, quét, sửa chỗ đáng sửa. Tối đa 2 lượt sửa. Báo chỗ cố ý giữ.
+- **Critic:** đọc skill, quét lại bản Editor đã sửa, chấm theo Bước 2 (cách kể) trước, Bước 3 (câu chữ) sau. Chỉ báo lỗi kèm số dòng, không sửa.
+- Script chỉ đếm, không kết luận: không đánh trượt chương chỉ vì con số.
+- Chỗ là lời tác giả tự viết thì chỉ báo, không tự sửa.
+- Xung đột giữa các skill: yêu cầu tác giả > giọng chương đã duyệt > khu-van-ai > viet-truyen, con-nguoi-1.
+
 ## Mỗi lần nhận việc
 
 1. Lấy bản mới nhất: `git fetch origin claude/clever-galileo-qxir0z && git merge --no-edit FETCH_HEAD`.

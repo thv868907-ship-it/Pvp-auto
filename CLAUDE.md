@@ -19,6 +19,7 @@ CLAUDE.md                  ← file này
   skills/
     viet-truyen/SKILL.md   ← quy tắc văn tự nhiên, không giọng AI
     con-nguoi-1/SKILL.md   ← hệ thống viết + biên tập tiểu thuyết
+    khu-van-ai/            ← kiểm duyệt: khử văn AI, có script quet.py (Editor, Critic dùng)
   commands/
     viet-chuong.md         ← lệnh tắt /viet-chuong
     sua-chuong.md          ← lệnh tắt /sua-chuong

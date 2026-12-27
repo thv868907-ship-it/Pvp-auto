@@ -6,7 +6,7 @@ Repo viết một bộ truyện dài kỳ bằng nhiều phiên Claude Code, m�
 
 ```
 CLAUDE.md               luật làm việc cho Claude
-.claude/skills/         2 skill viết truyện
+.claude/skills/         skill viết truyện (viet-truyen, con-nguoi-1) và kiểm duyệt (khu-van-ai)
 .claude/commands/       lệnh tắt /viet-chuong, /sua-chuong
 truyen/                 nội dung truyện chính thức
 ban-thao/               bản gốc tác giả (không sửa); bo/ = chương bị bỏ
