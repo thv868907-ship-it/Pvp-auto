@@ -1,7 +1,8 @@
 # Tiến độ
 
 ## Đang làm
-- Chờ tác giả chốt `tong-quan.md`.
+- Worldbuilder đề xuất 3 hướng thế giới, chờ tác giả chọn.
+- Chờ tác giả trả lời các câu hỏi trong `tong-quan.md`.
 
 ## Tình tiết đang treo
 
