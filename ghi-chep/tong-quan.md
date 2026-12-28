@@ -2,7 +2,8 @@
 
 > 💡 = tác giả đã nói. "Chưa chốt" = agent không tự quyết, chỉ được đề xuất.
 
-- Tên truyện: chưa chốt
+- Tên truyện: chưa chốt (💡 kiểu Hán Việt)
+- Bìa: 💡 đã chốt ảnh các bàn tay chộp quả tim trên nền sương xám, tác giả tự sửa thành 5 tay
 - Thể loại: 💡 fantasy tu tiên, khuynh hướng quỷ dị, hơi huyền ảo
 - Văn phong: 💡 kinh dị, kiểu Đạo Quỷ Dị Tiên (học không khí, không chép thiết lập hay câu chữ)
 - Giọng chuẩn: 💡 `giong-chuan.md` (bắt buộc đọc trước khi viết, sửa, chấm)
